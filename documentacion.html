@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema de diseño | Salud Animal La Plata</title>
+<meta name="description" content="Documentación del sistema de diseño del sitio de la Dirección de Zoonosis de La Plata: caso, análisis de referencia, variables, componentes y decisiones técnicas.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230d9488'%3E%3Ccircle cx='11' cy='4' r='2'/%3E%3Ccircle cx='18' cy='8' r='2'/%3E%3Ccircle cx='20' cy='16' r='2'/%3E%3Cpath d='M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="layout-main">
+
+  <header class="header-institucional">
+    <div class="contenedor">
+      <a href="index.html" class="header-institucional__marca">
+        <span class="header-institucional__icono">
+          <svg class="icono" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>
+        </span>
+        Zoonosis La Plata
+      </a>
+      <nav class="nav-institucional" data-abierto="false" aria-label="Navegación principal">
+        <button class="btn-menu" id="btnMenu" aria-expanded="false" aria-controls="navLista">
+          <span aria-hidden="true">☰</span>
+          <span class="solo-lectores">Abrir menú</span>
+        </button>
+        <ul class="nav-institucional__lista" id="navLista">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="#caso">El caso</a></li>
+          <li><a class="nav-link" href="#referencia">Análisis de referencia</a></li>
+          <li><a class="nav-link" href="#variables">Variables</a></li>
+          <li><a class="nav-link" href="#componentes">Componentes</a></li>
+          <li><a class="nav-link" href="#tecnicas">Decisiones técnicas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-bienvenida" style="padding-bottom: 0;">
+      <div class="contenedor" style="grid-template-columns: 1fr;">
+        <div>
+          <span class="seccion__eyebrow">Documentación integrada</span>
+          <h1 class="hero-bienvenida__titulo" style="font-size: var(--tipo-encabezado);">Sistema de diseño del sitio</h1>
+          <p class="hero-bienvenida__bajada">
+            En esta página se va a ver la documentación de las decisiones que se tomaron en cuanto al diseño, como la investigación, qué variables se utilizaron y cómo se construyó cada componente.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.1 SOBRE EL CASO -->
+    <section class="seccion" id="caso" aria-labelledby="titulo-caso">
+      <div class="contenedor">
+        <div class="seccion__encabezado">
+          <span class="seccion__eyebrow">4.1</span>
+          <h2 class="seccion__titulo" id="titulo-caso">Sobre el caso y fundamentación</h2>
+        </div>
+        <p class="seccion__descripcion">
+          La <strong>Dirección de Zoonosis de la Municipalidad de La Plata</strong> la elegí porque creo que presenta una problemática real por la falta de información al acceso de servicios, como los cronogramas semanales de castración y vacunación antirrábica que hay en los quirófanos móviles, se suelen publicar por fragmentos en distintos medios volviéndose disperso. Esto puede provocar que los usuarios pierdan turnos o no tengan conocimientos de estos servicios de quirófanos, no saber cuándo están por su barrio.
+        </p>
+        <p class="seccion__descripcion" style="margin-top: var(--espacio-componente);">
+El enfoque de público serían los vecinos del barrio, dueños de animales, y rescatistas. El objetivo entonces es centralizar y crear una optimización a la experiencia del usuario, uniendo toda la información en una única interfaz que sea ágil y actualizada constantemente con el cronograma territorial, junto los requisitos pre-quirúrgicos obligatorios y también el acceso a las gestiones en la sede fija.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4.2 ANÁLISIS DE REFERENCIA -->
+    <section class="seccion" id="referencia" aria-labelledby="titulo-referencia">
+      <div class="contenedor">
+        <div class="seccion__encabezado">
+          <span class="seccion__eyebrow">4.2</span>
+          <h2 class="seccion__titulo" id="titulo-referencia">Análisis de referencia (Deconstrucción)</h2>
+        </div>
+        <p class="seccion__descripcion">
+El sitio que se analizó es Mascotas de la Ciudad (CABA), para identificar patrones de diseño que se usan en los servicios de zoonosis. Con este desglose se obtuvo tres niveles:
+        </p>
+        <ul style="margin: var(--espacio-componente) 0; padding-left: 20px; color: var(--color-texto-secundario);">
+          <li style="margin-bottom: 8px;"><strong>Átomos:</strong> Botones de acción primaria, etiquetas de estado y contenedores de iconos institucionales.</li>
+          <li style="margin-bottom: 8px;"><strong>Moléculas:</strong> La tarjeta de información combinada (franja de fecha + cuerpo de dirección + llamada a la acción), adoptada y perfeccionada como base directa para el componente <code>.tarjeta-cronograma</code>.</li>
+          <li><strong>Organismos:</strong> Cabeceras fijas, barras de navegación y grillas dinámicas de contenidos.</li>
+        </ul>
+        <p class="seccion__descripcion" style="margin-top: var(--espacio-componente);">
+          <strong>Conexión directa con nuestro sistema:</strong> Del referente se heredó la prioridad de destacar la 
+          jerarquía temporal (fechas y horarios bien visibles arriba en las tarjetas), pero se mejoró sustancialmente 
+          la adaptabilidad técnica implementando <em>Container Queries</em> para que las tarjetas respondan al ancho de su 
+          columna contenedora y no únicamente al viewport general. Asimismo, la paleta cromática evolucionó del amarillo 
+          institucional analizado en el caso de estudio hacia una combinación de verde azulado (<code>--color-marca</code>) 
+          y coral (<code>--color-llamado-accion</code>), pensada para transmitir un tono a lo clínico pero que sea amigable, optimizado para el contexto de salud pública animal de este proyecto.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4.3 VARIABLES DEL SISTEMA -->
+    <section class="seccion" id="variables" aria-labelledby="titulo-variables">
+      <div class="contenedor">
+        <div class="seccion__encabezado">
+          <span class="seccion__eyebrow">4.3</span>
+          <h2 class="seccion__titulo" id="titulo-variables">Variables del sistema</h2>
+        </div>
+
+        <h3 style="margin-bottom: var(--espacio-componente);">Paleta de colores</h3>
+        <div class="doc-muestra-color">
+          <div class="doc-swatch">
+            <div class="doc-swatch__color" style="background-color: var(--color-marca);"></div>
+            <div class="doc-swatch__info">Marca<code>--color-marca #008f8c</code></div>
+          </div>
+          <div class="doc-swatch">
+            <div class="doc-swatch__color" style="background-color: var(--color-llamado-accion);"></div>
+            <div class="doc-swatch__info">Acción<code>--color-llamado-accion #ff6f59</code></div>
+          </div>
+          <div class="doc-swatch">
+            <div class="doc-swatch__color" style="background-color: var(--color-superficie); border-bottom:1px solid var(--color-borde);"></div>
+            <div class="doc-swatch__info">Superficie<code>--color-superficie #f8f9fa</code></div>
+          </div>
+          <div class="doc-swatch">
+            <div class="doc-swatch__color" style="background-color: var(--color-texto-principal);"></div>
+            <div class="doc-swatch__info">Texto principal<code>--color-texto-principal #212529</code></div>
+          </div>
+          <div class="doc-swatch">
+            <div class="doc-swatch__color" style="background-color: var(--color-texto-secundario);"></div>
+            <div class="doc-swatch__info">Texto secundario<code>--color-texto-secundario #6c757d</code></div>
+          </div>
+        </div>
+
+        <h3 style="margin: var(--espacio-bloque) 0 var(--espacio-componente);">Escala tipográfica</h3>
+        <table class="doc-tabla-tipografia">
+          <thead>
+            <tr><th>Variable</th><th>Valor</th><th>Uso</th><th>Ejemplo</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>--tipo-display</code></td><td>2.5rem / 40px</td><td>Título del hero</td><td style="font-size: var(--tipo-display); font-weight: 800;">Aa</td></tr>
+            <tr><td><code>--tipo-encabezado</code></td><td>1.75rem / 28px</td><td>Títulos de sección</td><td style="font-size: var(--tipo-encabezado); font-weight: 700;">Aa</td></tr>
+            <tr><td><code>--tipo-cuerpo</code></td><td>1rem / 16px</td><td>Texto base</td><td style="font-size: var(--tipo-cuerpo);">Aa</td></tr>
+            <tr><td><code>--tipo-leyenda</code></td><td>0.875rem / 14px</td><td>Notas, fechas, derechos</td><td style="font-size: var(--tipo-leyenda);">Aa</td></tr>
+          </tbody>
+        </table>
+
+        <h3 style="margin: var(--espacio-bloque) 0 var(--espacio-componente);">Escala de espaciado</h3>
+        <div class="doc-escala-espaciado">
+          <div>
+            <code class="doc-inventario-etiqueta">--espacio-micro (8px)</code>
+            <div class="doc-espaciado-barra" style="width: 0.5rem;"></div>
+          </div>
+          <div>
+            <code class="doc-inventario-etiqueta">--espacio-componente (16px)</code>
+            <div class="doc-espaciado-barra" style="width: 1rem;"></div>
+          </div>
+          <div>
+            <code class="doc-inventario-etiqueta">--espacio-bloque (40px)</code>
+            <div class="doc-espaciado-barra" style="width: 2.5rem;"></div>
+          </div>
+          <div>
+            <code class="doc-inventario-etiqueta">--espacio-seccion (80px / 5rem)</code>
+            <div class="doc-espaciado-barra" style="width: 5rem;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.4 INVENTARIO DE COMPONENTES -->
+    <section class="seccion" id="componentes" aria-labelledby="titulo-componentes">
+      <div class="contenedor">
+        <div class="seccion__encabezado">
+          <span class="seccion__eyebrow">4.4</span>
+          <h2 class="seccion__titulo" id="titulo-componentes">Inventario de componentes</h2>
+        </div>
+
+        <div class="doc-inventario-grupo">
+          <h3>Átomos</h3>
+          <div class="doc-atomos-fila" style="margin-top: var(--espacio-componente); display:flex; flex-wrap:wrap; gap: var(--espacio-componente); align-items:center;">
+            <a class="btn-accion" href="#">.btn-accion</a>
+            <span class="etiqueta-barrio">.etiqueta-barrio</span>
+            <span class="texto-destacado">.texto-destacado</span>
+          </div>
+        </div>
+
+<div class="doc-inventario-grupo">
+          <h3>Moléculas</h3>
+          <p class="seccion__descripcion" style="margin: var(--espacio-micro) 0 var(--espacio-componente);">
+            <code class="doc-inventario-etiqueta">.tarjeta-cronograma</code> -
+            combina fecha, etiqueta de servicio (.etiqueta-barrio), barrio, dirección y botón de acción. Componente clave adaptado mediante container queries.
+          </p>
+          <div style="max-width: 300px;">
+            <article class="tarjeta-cronograma">
+              <div class="tarjeta-cronograma__cabecera"><span>Lunes</span><span>10:00 - 14:00</span></div>
+              <div class="tarjeta-cronograma__cuerpo" style="padding-top: 0.8rem;">
+                <span class="etiqueta-barrio" style="font-size: 0.75rem; margin-top: 0; margin-bottom: 0.3rem; display: inline-block;">Castración gratuita</span>
+                <p class="tarjeta-cronograma__titulo" style="margin-top: 0;">Plaza Belgrano</p>
+                <p class="tarjeta-cronograma__direccion">
+                  <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Av. 13 y 39
+                </p>
+                <a href="#" class="btn-accion btn-accion--outline-marca" onclick="return false;">Ver mapa</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="doc-inventario-grupo">
+          <h3>Organismos</h3>
+          <p class="seccion__descripcion" style="margin-top: var(--espacio-micro);">
+            <code class="doc-inventario-etiqueta">.header-institucional</code>,
+            <code class="doc-inventario-etiqueta">.hero-bienvenida</code>,
+            <code class="doc-inventario-etiqueta">.grilla-cronogramas</code>,
+            <code class="doc-inventario-etiqueta">.seccion-mapa-cercania</code> y
+            <code class="doc-inventario-etiqueta">.footer-institucional</code>
+            operan estructurando bloques complejos en el sitio principal.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.5 DECISIONES TÉCNICAS -->
+    <section class="seccion" id="tecnicas" aria-labelledby="titulo-tecnicas">
+      <div class="contenedor">
+        <div class="seccion__encabezado">
+          <span class="seccion__eyebrow">4.5</span>
+          <h2 class="seccion__titulo" id="titulo-tecnicas">Decisiones técnicas y Layout CSS Grid</h2>
+        </div>
+        <p class="seccion__descripcion">
+          La grilla macro (<code class="doc-inventario-etiqueta">.layout-main</code>) define explícitamente tres áreas 
+          con <code>grid-template-areas</code> header, main y footer en lugar de depender del flujo normal del documento. 
+          Combinada con <code>grid-template-rows: auto 1fr auto</code> y <code>min-height: 100vh</code>, resuelve además el 
+          comportamiento de "sticky footer" (el pie de página queda anclado abajo aunque el contenido sea corto) usando 
+          Grid en vez de trucos de <code>position</code>. Dentro de esa macroestructura, cada organismo como 
+          <code class="doc-inventario-etiqueta">.grilla-cronogramas</code> despliega su propio grid adaptativo con 
+          <code>grid-template-columns</code>: 1 columna en mobile, 2 en tablet (≥768px) y 3 en desktop (≥1280px), 
+          dentro de un contenedor centrado con ancho máximo de 1200px.
+        </p>
+        <p class="seccion__descripcion" style="margin-top: var(--espacio-componente);">
+          El componente <code class="doc-inventario-etiqueta">.tarjeta-cronograma</code> implementa container queries 
+          para gestionar su disposición interna en función del espacio real que ocupa en la grilla y no del tamaño global 
+          de la pantalla del dispositivo.
+        </p>
+        <p class="seccion__descripcion" style="margin-top: var(--espacio-componente);">
+          Se aisló el espaciado vertical en el selector genérico <code>.seccion</code>, 
+           esto permite que cada organismo controle sus propias reglas internas de columnas sin generar conflictos de estilo.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-institucional">
+    <div class="contenedor">
+      <div>
+        <p class="footer-institucional__marca">
+          <span class="header-institucional__icono">
+            <svg class="icono" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>
+          </span>
+          Zoonosis La Plata
+        </p>
+        <p class="descripcion">Documentación oficial del sistema de diseño de este sitio.</p>
+      </div>
+      <div>
+        <h3>Navegación</h3>
+        <p><a href="index.html" class="enlace-inverso">Volver a la página de inicio</a></p>
+      </div>
+    </div>
+    <div class="footer-institucional__barra">
+      <div class="contenedor">
+        <span>© 2026 Municipalidad de La Plata - Departamento de Zoonosis.</span>
+        <span>Trabajo Práctico Maquetación Web.</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

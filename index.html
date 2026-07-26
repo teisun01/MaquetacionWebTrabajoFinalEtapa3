@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zoonosis La Plata | Salud Animal</title>
+<meta name="description" content="Cronogramas de quirófanos móviles, turnos y requisitos de castración y vacunación antirrábica gratuita en La Plata.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230d9488'%3E%3Ccircle cx='11' cy='4' r='2'/%3E%3Ccircle cx='18' cy='8' r='2'/%3E%3Ccircle cx='20' cy='16' r='2'/%3E%3Cpath d='M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="layout-main">
+
+  <header class="header-institucional">
+    <div class="contenedor">
+      <a href="#inicio" class="header-institucional__marca">
+        <span class="header-institucional__icono">
+          <svg class="icono" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>
+        </span>
+        Zoonosis La Plata
+      </a>
+      <nav class="nav-institucional" data-abierto="false" aria-label="Navegación principal">
+        <button class="btn-menu" id="btnMenu" aria-expanded="false" aria-controls="navLista">
+          <span aria-hidden="true">☰</span>
+          <span class="solo-lectores">Abrir menú</span>
+        </button>
+        <ul class="nav-institucional__lista" id="navLista">
+          <li><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li><a class="nav-link" href="#requisitos">Requisitos</a></li>
+          <li><a class="nav-link" href="#cronograma">Cronograma</a></li>
+          <li><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li><a class="nav-link" href="documentacion.html">Documentación</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- HERO -->
+    <section class="hero-bienvenida">
+      <div class="contenedor">
+        <div>
+          <span class="insignia" style="color:var(--color-marca)">
+            <svg class="icono" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>
+            MUNICIPALIDAD DE LA PLATA
+          </span>
+          <h1 class="hero-bienvenida__titulo">Salud Animal <span>La Plata</span></h1>
+          <p class="hero-bienvenida__bajada" style="color: var(--color-texto-secundario);">
+            Quirófanos móviles gratuitos que recorren los barrios cada semana para castración,
+            vacunación antirrábica y atención primaria de perros y gatos.
+          </p>
+          <div class="hero-bienvenida__acciones">
+            <a href="#contacto" class="btn-accion">Turnos Sede Fija</a>
+            <a href="#cronograma" class="btn-accion btn-accion--secundario">Ver cronograma</a>
+          </div>
+        </div>
+        <div class="hero-bienvenida__visual" role="img" aria-label="Ilustración de una huella de mascota">
+          <svg class="icono" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 1: REQUISITOS -->
+    <section class="seccion" id="requisitos" aria-labelledby="titulo-requisitos">
+      <div class="contenedor">
+        <div class="seccion__encabezado">
+          <h2 class="seccion__titulo" id="titulo-requisitos">Antes de venir a la castración</h2>
+          <p class="seccion__descripcion" style="color: var(--color-texto-secundario);">Tres requisitos breves para que la jornada sea segura para tu mascota.</p>
+        </div>
+
+        <div class="grilla-requisitos">
+          <article class="item-requisito">
+            <div class="item-requisito__icono-cont">
+              <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            </div>
+            <h3>Ayuno de 8 horas</h3>
+            <p style="color: var(--color-texto-secundario);">El animal no debe ingerir alimentos sólidos las 8 horas previas a la cirugía. Puede tomar agua.</p>
+          </article>
+          <article class="item-requisito">
+            <div class="item-requisito__icono-cont">
+              <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"/><path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M12 4v6"/><path d="M2 18h20"/></svg>
+            </div>
+            <h3>Traer manta o toalla</h3>
+            <p style="color: var(--color-texto-secundario);">Para el post-operatorio inmediato. Ayuda a mantener al animal abrigado y tranquilo.</p>
+          </article>
+          <article class="item-requisito">
+            <div class="item-requisito__icono-cont">
+              <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M6 17c0-1.7 1.5-3 3-3s3 1.3 3 3M14 9h4M14 13h4"/></svg>
+            </div>
+            <h3>Traer DNI</h3>
+            <p style="color: var(--color-texto-secundario);">El responsable mayor de edad debe presentar documento al momento del registro.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: BUSCADOR DE CERCANÍA -->
+    <section class="seccion seccion--alt" id="cercania" aria-labelledby="titulo-cercania">
+      <div class="contenedor">
+        <div class="seccion__encabezado">
+          <span class="seccion__eyebrow">Buscador</span>
+          <h2 class="seccion__titulo" id="titulo-cercania">Buscá tu quirófano más cercano</h2>
+          <p class="seccion__descripcion" style="color: var(--color-texto-secundario);">Ingresá tu barrio o usá tu ubicación para ver qué jornada te queda más a mano.</p>
+        </div>
+
+        <form class="buscador-ubicacion seccion-mapa-cercania__buscador" id="formBuscador">
+          <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <label class="solo-lectores" for="inputBarrio">Ingresá tu barrio o dirección</label>
+          <input type="text" id="inputBarrio" placeholder="Ingresá tu barrio o dirección">
+          <button type="button" class="btn-accion" id="btnGeo">
+            <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            Usar mi ubicación
+          </button>
+        </form>
+
+        <div class="seccion-mapa-cercania__columnas">
+          <div class="seccion-mapa-cercania__mapa" aria-label="Mapa ilustrativo con quirófanos móviles cercanos">
+            <svg viewBox="0 0 800 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <pattern id="grilla-punteada" width="24" height="24" patternUnits="userSpaceOnUse">
+                  <circle cx="2" cy="2" r="1.4" fill="var(--color-marca)" opacity="0.18"/>
+                </pattern>
+              </defs>
+              <rect width="800" height="320" fill="url(#grilla-punteada)"/>
+              <path d="M20 220 C 200 260, 300 140, 480 190 S 700 120, 780 160" fill="none" stroke="var(--color-marca)" stroke-width="2" opacity="0.35"/>
+              <path d="M40 90 C 220 60, 340 190, 520 130 S 680 220, 770 90" fill="none" stroke="var(--color-marca)" stroke-width="2" opacity="0.25"/>
+            </svg>
+            <div class="seccion-mapa-cercania__marcador" style="top: 30%; left: 12%;">
+              <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="seccion-mapa-cercania__marcador" style="top: 18%; left: 60%;">
+              <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="seccion-mapa-cercania__marcador" style="top: 60%; left: 78%;">
+              <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="seccion-mapa-cercania__marcador seccion-mapa-cercania__marcador--activo" style="top: 45%; left: 38%;">
+              <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+          </div>
+
+          <div class="seccion-mapa-cercania__resultado">
+            <span class="etiqueta-barrio">Más cercano</span>
+            <p class="tarjeta-cronograma__titulo" style="margin-top: 0.6rem;">A 2 cuadras: Plaza Moreno</p>
+            <p class="seccion-mapa-cercania__resultado-fila" style="color: var(--color-texto-secundario);">
+              <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Jueves 15 - 10:00 a 14:00 hs
+            </p>
+            <a href="#" class="btn-accion btn-accion--marca" style="width: 100%;">
+              <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Cómo llegar
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: CRONOGRAMA -->
+    <section class="seccion" id="cronograma" aria-labelledby="titulo-cronograma">
+      <div class="contenedor">
+        <div class="seccion__encabezado">
+          <span class="seccion__eyebrow">Esta semana</span>
+          <h2 class="seccion__titulo" id="titulo-cronograma">Cronograma Semanal Quirófanos Móviles</h2>
+          <p class="seccion__descripcion" style="color: var(--color-texto-secundario);">Estas son las próximas jornadas de los quirófanos móviles. La atención es por orden de llegada hasta cubrir el cupo diario.</p>
+        </div>
+
+       <div class="grilla-cronogramas">
+  <article class="tarjeta-cronograma">
+    <div class="tarjeta-cronograma__cabecera"><span>Martes 21</span><span>13:30 - 16:30</span></div>
+    <div class="tarjeta-cronograma__cuerpo" style="padding-top: 0.8rem;">
+      <span class="etiqueta-barrio" style="font-size: 0.75rem; margin-top: 0; margin-bottom: 0.3rem; display: inline-block;">Vacunación antirrábica</span>
+      <p class="tarjeta-cronograma__titulo" style="margin-top: 0;">Abasto</p>
+      <p class="tarjeta-cronograma__direccion" style="color: var(--color-texto-secundario);">
+        <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
+        Plaza María Auxiliadora, 208 e/ 516 y 516 bis
+      </p>
+      <a href="#" class="btn-accion btn-accion--outline-marca" onclick="return false;" aria-label="Ver ubicación en mapa (demostración)">
+        <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
+        Ver mapa
+      </a>
+    </div>
+  </article>
+
+  <article class="tarjeta-cronograma">
+    <div class="tarjeta-cronograma__cabecera"><span>Miércoles 22</span><span>13:30 - 16:30</span></div>
+    <div class="tarjeta-cronograma__cuerpo" style="padding-top: 0.8rem;">
+      <span class="etiqueta-barrio" style="font-size: 0.75rem; margin-top: 0; margin-bottom: 0.3rem; display: inline-block;">Vacunación antirrábica</span>
+      <p class="tarjeta-cronograma__titulo" style="margin-top: 0;">Abasto</p>
+      <p class="tarjeta-cronograma__direccion" style="color: var(--color-texto-secundario);">
+        <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
+        Plaza María Auxiliadora, 208 e/ 516 y 516 bis
+      </p>
+      <a href="#" class="btn-accion btn-accion--outline-marca" onclick="return false;" aria-label="Ver ubicación en mapa (demostración)">
+        <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
+        Ver mapa
+      </a>
+    </div>
+  </article>
+
+  <article class="tarjeta-cronograma">
+    <div class="tarjeta-cronograma__cabecera"><span>Jueves 23 y Viernes 24</span><span>13:30 - 16:30</span></div>
+    <div class="tarjeta-cronograma__cuerpo" style="padding-top: 0.8rem;">
+      <span class="etiqueta-barrio" style="font-size: 0.75rem; margin-top: 0; margin-bottom: 0.3rem; display: inline-block;">Vacunación antirrábica</span>
+      <p class="tarjeta-cronograma__titulo" style="margin-top: 0;">Abasto</p>
+      <p class="tarjeta-cronograma__direccion" style="color: var(--color-texto-secundario);">
+        <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
+        Plaza María Auxiliadora, 208 e/ 516 y 516 bis
+      </p>
+      <a href="#" class="btn-accion btn-accion--outline-marca" onclick="return false;" aria-label="Ver ubicación en mapa (demostración)">
+        <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
+        Ver mapa
+      </a>
+    </div>
+  </article>
+</div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer-institucional" id="contacto">
+    <div class="contenedor">
+      <div>
+        <p class="footer-institucional__marca">
+          <span class="header-institucional__icono">
+            <svg class="icono" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>
+          </span>
+          Zoonosis La Plata
+        </p>
+        <p class="descripcion" style="color: var(--color-texto-secundario);">Sede central de Zoonosis y atención de turnos para sede fija.</p>
+        <p class="bloque-contacto__fila" style="margin-top: var(--espacio-componente); color: var(--color-texto-secundario);">
+          <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          Avenida 52 y 120, La Plata
+        </p>
+
+            <div class="footer-mapa-simulado" aria-label="Mapa simulado de la sede">
+          <div class="footer-mapa-simulado__contenido">
+            <svg class="icono footer-mapa-simulado__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span class="footer-mapa-simulado__texto">Mapa de la sede</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div>
+        <h3>Contacto</h3>
+        <a class="bloque-contacto__fila" href="tel:+542214270000" style="color: var(--color-texto-secundario);">
+          <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.79.65 2.65a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.43-1.27a2 2 0 0 1 2.11-.45c.86.31 1.75.53 2.65.65A2 2 0 0 1 22 16.92Z"/></svg>
+          (0221) 427-0000
+        </a>
+        <a class="bloque-contacto__fila" href="tel:+542214821111" style="color: var(--color-texto-secundario);">
+          <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.79.65 2.65a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.43-1.27a2 2 0 0 1 2.11-.45c.86.31 1.75.53 2.65.65A2 2 0 0 1 22 16.92Z"/></svg>
+          (0221) 482-1111
+        </a>
+        <a class="bloque-contacto__fila" href="mailto:zoonosis@laplata.gob.ar" style="color: var(--color-texto-secundario);">
+          <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          zoonosis@laplata.gob.ar
+        </a>
+        <h3>Horarios</h3>
+        <p class="footer-institucional__nota" style="color: var(--color-texto-secundario);">
+          Lunes a viernes - 08:00 a 14:00 hs
+        </p>
+      </div>
+
+      <div>
+        <h3>Seguinos</h3>
+        <div class="footer-institucional__redes">
+          <a href="#" aria-label="Facebook" onclick="return false;">
+            <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3Z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" onclick="return false;">
+            <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </a>
+          <a href="#" aria-label="X" onclick="return false;">
+            <svg class="icono" viewBox="0 0 640 640" fill="currentColor" aria-hidden="true">
+              <path d="M453.2 112L523.8 112L369.6 288.2L551 528L409 528L297.7 382.6L170.5 528L99.8 528L264.7 339.5L90.8 112L236.4 112L336.9 244.9L453.2 112zM428.4 485.8L467.5 485.8L215.1 152L173.1 152L428.4 485.8z"/>
+            </svg>
+          </a>
+        </div>
+        <p class="footer-institucional__nota" style="color: var(--color-texto-secundario);">
+          Toda la atención de Zoonosis es gratuita. Si tenés dudas, comunicate por teléfono en horario de atención.
+        </p>
+        <p class="footer-institucional__nota"><a href="documentacion.html" class="enlace-inverso">Sistema de diseño del sitio</a></p>
+      </div>
+    </div>
+
+    <div class="footer-institucional__barra">
+      <div class="contenedor">
+        <span>© 2026 Municipalidad de La Plata - Departamento de Zoonosis.</span>
+        <span>Salud animal, salud pública.</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
